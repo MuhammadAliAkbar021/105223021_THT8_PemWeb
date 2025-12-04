@@ -50,12 +50,12 @@ document.getElementById("contactForm").addEventListener("submit", function(e) {
     valid = false;
   }
 
-  // JIKA VALID, TAMPILKAN PESAN SUKSES + RESET FORM
+  // JIKA VALID → TAMPILKAN PESAN SUKSES + RESET FORM
   if (valid) {
     successMessage.textContent = "Pesan berhasil dikirim!";
     successMessage.style.display = "block";
 
-    // Reset 
+    // Reset form
     nameInput.value = "";
     emailInput.value = "";
     messageInput.value = "";
